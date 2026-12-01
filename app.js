@@ -1,6 +1,4 @@
-/* ============================================================
-   NAVIGASI HALAMAN
-   ============================================================ */
+/* NAVIGASI HALAMAN */
 function showPage(page) {
   const user = AUTH.getCurrentUser();
   if (!user) return;
@@ -36,9 +34,7 @@ function showPage(page) {
   }
 }
 
-/* ============================================================
-   UTILITIES
-   ============================================================ */
+/* UTILITIES */
 function escapeHtml(str) {
   if (str === null || str === undefined) return '';
   const div = document.createElement('div');
@@ -70,9 +66,7 @@ function showToast(msg) {
   setTimeout(() => toast.remove(), 3000);
 }
 
-/* ============================================================
-   INIT — CEK SESSION SAAT HALAMAN DIBUKA
-   ============================================================ */
+/*INIT — CEK SESSION SAAT HALAMAN DIBUKA*/
 (function init() {
   try {
     const user = AUTH.getCurrentUser();
@@ -88,9 +82,7 @@ function showToast(msg) {
     location.reload();
   }
 })();
-/* ============================================================
-   TEMA GELAP / TERANG
-   ============================================================ */
+/* TEMA GELAP / TERANG */
 function applyTheme(t) {
   document.documentElement.dataset.theme = t;
   const b = document.getElementById('themeBtn');
